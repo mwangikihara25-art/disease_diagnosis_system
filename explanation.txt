@@ -1,0 +1,45 @@
+# PROLOG DISEASE DIAGNOSIS SYSTEM
+
+## 1. Introduction
+The Prolog Disease Diagnosis System is a knowledge-based system developed using Prolog. Its purpose is to identify possible diseases based on symptoms provided by a user. The system considers two diseases: malaria and influenza.
+
+## 2. Diseases and Symptoms
+The system contains two diseases:
+
+- **Malaria:** Fever, headache, chills, sweating and nausea.
+- **Influenza:** Fever, headache, body aches, cough and sore throat.
+
+Each symptom is assigned a certainty factor representing its illustrative level of importance in the system.
+
+## 3. Diagnostic Rules
+The system uses two diagnostic approaches:
+
+**Approach 1: All Symptoms**
+
+The system checks whether all the symptoms associated with a particular disease are present in the patient's reported symptoms. If all are present, the diagnosis succeeds.
+
+**Approach 2: Enough Symptoms**
+
+The system counts the matching symptoms. If at least three symptoms match a disease, the system identifies it as a possible diagnosis.
+
+## 4. Use of Recursion
+Recursion is used to process lists of symptoms.
+
+The system checks one symptom at a time and continues checking the remaining symptoms until the list is empty. The empty list acts as the base case that stops recursion.
+
+## 5. Interactive User Questions
+The system uses the Prolog `read/1` predicate to ask users questions about their symptoms. Users respond with `yes.` or `no.`. The answers are collected and used during diagnosis.
+
+## 6. Certainty Factor Calculation
+Each symptom has an assigned certainty factor. The system calculates confidence by adding the certainty factors of matching symptoms and dividing the total by the number of matching symptoms.
+
+The result is multiplied by 100 to obtain a percentage.
+
+## 7. Explanation Facility
+The explanation facility displays the symptoms that support each possible diagnosis. This helps users understand why the system identified a particular disease.
+
+## 8. Limitation of the System
+The system uses a limited number of diseases and symptoms. Some diseases have similar symptoms, which may lead to incorrect results. The certainty factors are illustrative and are not medically validated probabilities. Therefore, the system should not replace professional medical diagnosis.
+
+## 9. Conclusion
+The project demonstrates how Prolog can be used to develop a simple knowledge-based system. It applies facts, rules, recursion, user interaction, certainty factors and explanations to identify possible diseases based on reported symptoms.
